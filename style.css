@@ -1,0 +1,200 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f1f5f9;
+    color: #0f172a;
+    line-height: 1.5;
+    padding-bottom: 3rem;
+}
+
+.page-header {
+    background-color: #0f172a;
+    color: #f8fafc;
+    text-align: center;
+    padding: 1.75rem 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.page-header p {
+    color: #cbd5e1;
+    margin-top: 0.35rem;
+}
+
+.container {
+    width: min(960px, 92%);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1.35rem;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+}
+
+.card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.field label {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+input {
+    padding: 0.55rem 0.75rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 0.95rem;
+}
+
+input:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+.form-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.btn {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 0.55rem 1rem;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #1d4ed8;
+}
+
+.btn-secondary {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+.btn-edit {
+    background-color: #f59e0b;
+    color: #111827;
+    padding: 0.35rem 0.7rem;
+    font-size: 0.82rem;
+}
+
+.btn-delete {
+    background-color: #ef4444;
+    color: #ffffff;
+    padding: 0.35rem 0.7rem;
+    font-size: 0.82rem;
+}
+
+.btn-danger-outline {
+    background-color: transparent;
+    color: #dc2626;
+    border: 1px solid #fca5a5;
+}
+
+.btn-danger-outline:hover {
+    background-color: #fef2f2;
+}
+
+.hidden {
+    display: none;
+}
+
+.status-msg {
+    margin-top: 0.65rem;
+    min-height: 1.25rem;
+    font-size: 0.88rem;
+    color: #047857;
+    font-weight: 500;
+}
+
+.table-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.table-header h2 {
+    margin-bottom: 0;
+}
+
+.table-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 0.7rem 0.65rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: #475569;
+    background-color: #f8fafc;
+}
+
+.actions-cell {
+    display: flex;
+    gap: 0.45rem;
+}
+
+.empty-state {
+    text-align: center;
+    color: #64748b;
+    padding: 1.5rem 0.5rem 0.5rem;
+}

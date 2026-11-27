@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Harikaran">
+    <meta name="description" content="CRUD operations in plain JavaScript using browser localStorage.">
+    <title>JavaScript LocalStorage CRUD App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <header class="page-header">
+        <h1>JavaScript LocalStorage CRUD</h1>
+        <p>Create, Read, Update, and Delete records persisted in your browser.</p>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2 id="form-title">Add New Record</h2>
+            <form id="record-form" autocomplete="off">
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="name-input">Full Name</label>
+                        <input id="name-input" type="text" placeholder="e.g. Aanya Sharma" required>
+                    </div>
+                    <div class="field">
+                        <label for="email-input">Email</label>
+                        <input id="email-input" type="email" placeholder="e.g. aanya@example.com" required>
+                    </div>
+                    <div class="field">
+                        <label for="role-input">Role</label>
+                        <input id="role-input" type="text" placeholder="e.g. Data Analyst" required>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <button id="submit-btn" type="submit" class="btn btn-primary">Add Record</button>
+                    <button id="cancel-btn" type="button" class="btn btn-secondary hidden">Cancel Edit</button>
+                </div>
+                <p id="status-msg" class="status-msg" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="table-header">
+                <h2>Saved Records (<span id="record-count">0</span>)</h2>
+                <div class="table-tools">
+                    <input id="search-input" type="search" placeholder="Search by name, email, or role...">
+                    <button id="clear-btn" type="button" class="btn btn-danger-outline">Clear All</button>
+                </div>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Role</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="records-body"></tbody>
+                </table>
+                <p id="empty-state" class="empty-state">No records saved yet. Add one above to get started.</p>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
